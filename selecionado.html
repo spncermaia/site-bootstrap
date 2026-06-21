@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Item selecionado — Urbana Concreto</title>
+  <meta name="description" content="Detalhes do produto selecionado na loja Urbana Concreto.">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-urbana sticky-top">
+      <div class="container">
+        <a class="navbar-brand font-display" href="index.html">URBANA<span>.</span>CONCRETO</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#vitrine">Coleção</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#depoimentos">Depoimentos</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="selecionado.html">Item selecionado</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="detalhe-section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="num">03</span>
+        <h2>Item selecionado</h2>
+        <span class="line"></span>
+      </div>
+
+      <div class="detalhe-card">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-6">
+            <div class="detalhe-img">
+              <img id="produtoImagem" src="img/jaqueta-jeans.svg" alt="Imagem do produto selecionado">
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <p class="peca-num" id="produtoCategoria">Jaquetas</p>
+            <h1 class="font-display" id="produtoNome">Jaqueta Jeans Oversized</h1>
+            <p class="lead text-dark" id="produtoDescricao">Denim pesado lavado a pedra, modelagem ampla e botões duplos. Ideal pra empilhar camadas no visual streetwear.</p>
+            <p class="valor-detalhe" id="produtoValor">R$ 289</p>
+
+            <ul class="lista-detalhes">
+              <li>Produto com visual urbano e moderno.</li>
+              <li>Peça da coleção inverno 2026.</li>
+              <li>Entrega fictícia para projeto acadêmico.</li>
+            </ul>
+
+            <div class="d-flex gap-3 flex-wrap mt-4">
+              <a href="index.html#vitrine" class="btn btn-spray">Voltar para coleção</a>
+              <a href="index.html" class="btn btn-outline-dark fw-bold rounded-0">Página inicial</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-urbana">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h5 class="font-display">Urbana Concreto</h5>
+          <p class="small">Streetwear feito pra quem vive a cidade em movimento.</p>
+        </div>
+        <div class="col-6 col-md-4">
+          <h5 class="font-display">Navegação</h5>
+          <ul class="list-unstyled d-flex flex-column gap-2">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="index.html#vitrine">Coleção</a></li>
+            <li><a href="selecionado.html">Item selecionado</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h5 class="font-display">Siga a marca</h5>
+          <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+          <a href="#" class="social-icon" aria-label="TikTok">TT</a>
+          <a href="#" class="social-icon" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+      <hr>
+      <p class="copyright mb-0">© 2026 Urbana Concreto. Projeto acadêmico — site fictício.</p>
+    </div>
+  </footer>
+
+  <script>
+    const produtos = {
+      jaqueta: {
+        nome: 'Jaqueta Jeans Oversized',
+        imagem: 'img/jaqueta-jeans.svg',
+        descricao: 'Denim pesado lavado a pedra, modelagem ampla e botões duplos. Ideal pra empilhar camadas no visual streetwear.',
+        valor: 'R$ 289',
+        categoria: 'Jaquetas'
+      },
+      moletom: {
+        nome: 'Moletom Capuz Spray',
+        imagem: 'img/moletom.svg',
+        descricao: 'Moletom flanelado 100% algodão, bolso canguru reforçado e cordão emborrachado.',
+        valor: 'R$ 219',
+        categoria: 'Moletons'
+      },
+      cargo: {
+        nome: 'Cargo Pocket Six',
+        imagem: 'img/calca-cargo.svg',
+        descricao: 'Sarja resistente com seis bolsos utilitários e cintura ajustável por presilhas.',
+        valor: 'R$ 249',
+        categoria: 'Calças'
+      },
+      camiseta: {
+        nome: 'Tee Oversized Selo UC',
+        imagem: 'img/camiseta.svg',
+        descricao: 'Camiseta 100% algodão penteado, modelagem boxy e estampa serigrafada no peito.',
+        valor: 'R$ 129',
+        categoria: 'Camisetas'
+      },
+      tenis: {
+        nome: 'Chunky Runner 02',
+        imagem: 'img/tenis.svg',
+        descricao: 'Sola alta em EVA injetado, cabedal em couro sintético e detalhes refletivos.',
+        valor: 'R$ 349',
+        categoria: 'Calçados'
+      },
+      bone: {
+        nome: 'Boné Aba Reta Patch',
+        imagem: 'img/bone.svg',
+        descricao: 'Estrutura rígida em 6 painéis, aba reta e patch bordado removível.',
+        valor: 'R$ 99',
+        categoria: 'Acessórios'
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const chave = params.get('produto') || 'jaqueta';
+    const produto = produtos[chave] || produtos.jaqueta;
+
+    document.getElementById('produtoNome').textContent = produto.nome;
+    document.getElementById('produtoImagem').src = produto.imagem;
+    document.getElementById('produtoImagem').alt = produto.nome;
+    document.getElementById('produtoDescricao').textContent = produto.descricao;
+    document.getElementById('produtoValor').textContent = produto.valor;
+    document.getElementById('produtoCategoria').textContent = produto.categoria;
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
